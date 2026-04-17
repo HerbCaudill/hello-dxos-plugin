@@ -1,4 +1,7 @@
 {
-  "database": "beads.db",
-  "jsonl_export": "issues.jsonl"
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "hello_dxos_plugin",
+  "project_id": "88f909d0-9cd3-4ce8-b479-6b2b19f51a4e"
 }
